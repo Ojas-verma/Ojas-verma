@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Ojas%20Verma&fontSize=72&fontColor=ffffff&fontAlignY=40&desc=Building%20intelligent%20systems%20%E2%80%94%20one%20commit%20at%20a%20time&descSize=16&descAlignY=62&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Ojas%20Verma&fontSize=52&fontColor=ffffff&fontAlignY=42&desc=Building%20intelligent%20systems%20%E2%80%94%20one%20commit%20at%20a%20time&descSize=15&descAlignY=64&animation=fadeIn" width="100%" />
 
 <br/>
 
@@ -336,7 +336,7 @@ Merged multiple pull requests into open source repositories across both years.
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.demolab.com/?user=Ojas-verma&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=Ojas-verma&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
 
 <br/><br/>
 
