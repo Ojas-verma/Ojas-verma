@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Ojas%20Verma&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Building%20intelligent%20systems%20%E2%80%94%20one%20commit%20at%20a%20time&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Ojas%20Verma&fontSize=72&fontColor=ffffff&fontAlignY=40&desc=Building%20intelligent%20systems%20%E2%80%94%20one%20commit%20at%20a%20time&descSize=16&descAlignY=62&animation=fadeIn" width="100%" />
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Full+Stack+Developer;Machine+Learning+Enthusiast;Backend+Engineering+Learner;Problem+Solver)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Full+Stack+Developer;Machine+Learning+Enthusiast;Backend+Engineering+Learner;Problem+Solver)](https://git.io/typing-svg)
 
 <br/>
 
@@ -36,34 +36,40 @@
 
 ## `$ whoami`
 
-```yaml
-┌─────────────────────────────────────────────────────────────────┐
-│                                                                   │
-│   name         : Ojas Verma                                       │
-│   location     : Mumbai, India 🇮🇳                                │
-│   role         : Software Engineering Student                     │
-│   education    : B.Tech CSE @ Symbiosis Institute of Technology   │
-│                  Pune, Maharashtra  [ 2023 – Present ]            │
-│                                                                   │
-│   currently    : Building → Portfolio Risk Classification System  │
-│                  Learning → System Design + ML Deployment         │
-│                                                                   │
-│   focus_areas  :                                                  │
-│     - Full Stack Development    (React · Node.js · TypeScript)    │
-│     - Machine Learning          (CV · YOLO · Scikit-learn)        │
-│     - Backend Engineering       (FastAPI · Express · REST)        │
-│     - DSA & System Design       (Graphs · DP · Scalability)       │
-│     - Cloud & DevOps            (Docker · Firebase · Git)         │
-│                                                                   │
-│   build_style  :                                                  │
-│     - Systems that handle real load                               │
-│     - ML pipelines that beat baselines                            │
-│     - APIs that are clean and fast                                │
-│                                                                   │
-│   open_to      : SWE Internships · ML Roles · Collaborations      │
-│                                                                   │
-└─────────────────────────────────────────────────────────────────┘
-```
+<div align="center">
+
+<table>
+<tr>
+<td><b>name</b></td>
+<td>Ojas Verma</td>
+</tr>
+<tr>
+<td><b>location</b></td>
+<td>Mumbai, India 🇮🇳</td>
+</tr>
+<tr>
+<td><b>role</b></td>
+<td>Software Engineering Student</td>
+</tr>
+<tr>
+<td><b>education</b></td>
+<td>B.Tech CSE &nbsp;·&nbsp; Symbiosis Institute of Technology, Pune &nbsp;·&nbsp; 2023 – Present</td>
+</tr>
+<tr>
+<td><b>focus areas</b></td>
+<td>Full Stack Dev &nbsp;·&nbsp; Machine Learning &nbsp;·&nbsp; Backend Engineering &nbsp;·&nbsp; DSA &nbsp;·&nbsp; Cloud & DevOps</td>
+</tr>
+<tr>
+<td><b>build style</b></td>
+<td>Systems that handle real load &nbsp;·&nbsp; ML pipelines that beat baselines &nbsp;·&nbsp; APIs that are clean and fast</td>
+</tr>
+<tr>
+<td><b>open to</b></td>
+<td>SWE Internships &nbsp;·&nbsp; ML Roles &nbsp;·&nbsp; Collaborations</td>
+</tr>
+</table>
+
+</div>
 
 <br/>
 
@@ -99,13 +105,14 @@
 
 **ML & Computer Vision**
 
-<img src="https://skillicons.dev/icons?i=opencv,sklearn&theme=dark" />
+<img src="https://skillicons.dev/icons?i=opencv,sklearn,tensorflow&theme=dark" />
 &nbsp;
-<img src="https://img.shields.io/badge/YOLOv5-00FFFF?style=flat-square&logo=data:image/svg+xml;base64,&logoColor=black&labelColor=111" />
-<img src="https://img.shields.io/badge/YOLOv8-00E5FF?style=flat-square&logoColor=black" />
-<img src="https://img.shields.io/badge/MobileNetV2-FF6B6B?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/LSTM-A78BFA?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/YOLOv5-00CFFF?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwMCIgZD0iTTEyIDJMMiA3bDEwIDUgMTAtNS0xMC01ek0yIDE3bDEwIDUgMTAtNS0xMC01LTEwIDV6TTIgMTJsMTAgNSAxMC01LTEwLTUtMTAgNXoiLz48L3N2Zz4=&logoColor=black" />
+<img src="https://img.shields.io/badge/YOLOv8-0099FF?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwMCIgZD0iTTEyIDJMMiA3bDEwIDUgMTAtNS0xMC01ek0yIDE3bDEwIDUgMTAtNS0xMC01LTEwIDV6TTIgMTJsMTAgNSAxMC01LTEwLTUtMTAgNXoiLz48L3N2Zz4=&logoColor=white" />
+<img src="https://img.shields.io/badge/MobileNetV2-66FCF1?style=for-the-badge&logo=google&logoColor=black" />
+<img src="https://img.shields.io/badge/LSTM-7C3AED?style=for-the-badge&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
 
 <br/>
 
@@ -210,43 +217,41 @@
 
 ---
 
-## 🧠 Areas of Interest
+## 🎯 Current Focus
 
 <div align="center">
 
 <table>
 <tr>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=opencv&theme=dark" width="40"/><br/>
-  <sub><b>Computer Vision</b></sub>
+<td width="33%" valign="top" style="border-left: 3px solid #58a6ff; padding-left: 12px;">
+
+**🔨 Building**
+
+- Portfolio Risk Classification System
+- ML Deployment via FastAPI
+- Backend APIs — clean & fast
+- Streamlit dashboard refinement
+
 </td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="40"/><br/>
-  <sub><b>Machine Learning</b></sub>
+<td width="33%" valign="top" style="border-left: 3px solid #a78bfa; padding-left: 12px;">
+
+**📚 Learning**
+
+- Graphs & Trees
+- Dynamic Programming
+- System Design fundamentals
+- REST API design patterns
+
 </td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="40"/><br/>
-  <sub><b>Backend Engineering</b></sub>
-</td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="40"/><br/>
-  <sub><b>Full Stack Dev</b></sub>
-</td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="40"/><br/>
-  <sub><b>Cloud Computing</b></sub>
-</td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="40"/><br/>
-  <sub><b>DSA</b></sub>
-</td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="40"/><br/>
-  <sub><b>System Design</b></sub>
-</td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="40"/><br/>
-  <sub><b>Scalable Systems</b></sub>
+<td width="33%" valign="top" style="border-left: 3px solid #66fcf1; padding-left: 12px;">
+
+**🔭 Exploring**
+
+- Docker containerization
+- Cloud Fundamentals
+- TypeScript advanced patterns
+- ML deployment pipelines
+
 </td>
 </tr>
 </table>
@@ -257,57 +262,15 @@
 
 ---
 
-## 🎯 Current Focus
-
-```bash
-$ cat current_focus.md
-```
-
-<table>
-<tr>
-<td width="50%">
-
-**🔨 Building**
-- Portfolio Risk Classification System
-  - ML deployment via FastAPI
-  - Streamlit dashboard refinement
-  - Model performance optimization
-
-**📐 Designing**
-- System Design fundamentals
-- Backend scalability patterns
-- Distributed systems concepts
-
-</td>
-<td width="50%">
-
-**📚 Deepening**
-- DSA — Graphs, Trees, Dynamic Programming
-- ML deployment pipelines
-- REST API design patterns
-
-**⚡ Exploring**
-- Docker containerization workflows
-- Cloud infrastructure basics
-- TypeScript advanced patterns
-
-</td>
-</tr>
-</table>
-
-<br/>
-
----
-
 ## 🔢 DSA Practice
 
 ```
 Focus Areas:
-  ├── Arrays & Strings          ████████████░░░░  Consistent practice
-  ├── Trees & Binary Search     ███████████░░░░░  Ongoing
-  ├── Graphs                    ████████░░░░░░░░  Active focus
-  ├── Dynamic Programming       ████████░░░░░░░░  Active focus
-  └── System Design Fundamentals █████░░░░░░░░░░  Learning
+  ├── Arrays & Strings          ████████████░░░░  Consistent
+  ├── Trees & Binary Search     ███████████░░░░░  Practicing
+  ├── Graphs                    ████████░░░░░░░░  Learning
+  ├── Dynamic Programming       ████████░░░░░░░░  Learning
+  └── System Design Fundamentals █████░░░░░░░░░░  Improving
 
 Platform: LeetCode  →  https://leetcode.com/u/OjasVerma/
 ```
@@ -318,73 +281,24 @@ Platform: LeetCode  →  https://leetcode.com/u/OjasVerma/
 
 ---
 
-## 🏅 Certifications
+## 🏅 Certifications & Achievements
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-**☁️ Nutanix Certified Associate (NCA-6)**
-`Nutanix`
-Cloud infrastructure & virtualization fundamentals — vendor-certified.
-
----
-
-**☁️ Cloud Computing Fundamentals**
-`IBM`
-Core concepts of cloud architecture, deployment models, and services.
-
-</td>
-<td width="50%" valign="top">
-
-**📊 Data Analytics Job Simulation**
-`Deloitte × Forage`
-Real-world data analytics workflows modeled on Deloitte consulting projects.
-
----
-
-**🤖 Full Stack Generative & Agentic AI with Python**
-`Udemy`
-End-to-end AI application development using Python and modern LLM tooling.
-
-</td>
-</tr>
-</table>
+| Certification | Issuer |
+|---|---|
+| ☁️ Nutanix Certified Associate (NCA-6) | Nutanix |
+| ☁️ Cloud Computing Fundamentals | IBM |
+| 📊 Data Analytics Job Simulation | Deloitte × Forage |
+| 🤖 Full Stack Generative & Agentic AI with Python | Udemy |
 
 <br/>
 
----
+**🎃 Hacktoberfest 2024 &nbsp;·&nbsp; 🎃 Hacktoberfest 2025**
 
-## 👥 Community & Leadership
+Merged multiple pull requests into open source repositories across both years.
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**CODEX SIT**
-`Aug 2023 – Jul 2025`
-
-Programming community member at SIT. Mentored peers on problem-solving approaches and contributed to organizing coding events that grew technical participation.
-
-</td>
-<td width="33%" valign="top">
-
-**SymbiTech — SIT**
-`Sep 2023 – Sep 2024`
-
-Technical Event Volunteer. Supported on-ground coordination for events including Laser Lock and Bug2Bot, ensuring smooth execution.
-
-</td>
-<td width="33%" valign="top">
-
-**ISKCON Pune (NVCC)**
-`Jul 2025 – Oct 2025`
-
-Media & Digital Outreach Volunteer. Created digital content — videos, thumbnails, banners — and improved online engagement through consistent delivery.
-
-</td>
-</tr>
-</table>
+</div>
 
 <br/>
 
@@ -422,7 +336,11 @@ Media & Digital Outreach Volunteer. Created digital content — videos, thumbnai
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ojas-verma&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-streak-stats.demolab.com/?user=Ojas-verma&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ojas-verma&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=7c3aed&point=00d9ff&area=true&area_color=302b63" width="95%" />
 
 </div>
 
